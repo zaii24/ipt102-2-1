@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\majaniipt102-2\\wpfmajani\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\majaniipt102-2\\wpfmajani\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
@@ -37,10 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\majaniipt102-2\\domainframework\\commands\\deleteroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\commands\\deleteroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\majaniipt102-2\\wpfmajani\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/1Room/True/SqlTable/dbo.RoomData.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
@@ -180,11 +180,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\WPFMajani\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WPFMajani\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\WPFMajani\\App.xaml.cs",
+              "RelativeToolTip": "WPFMajani\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T06:17:04.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "RoomExtension.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\DomainFramework\\Extensions\\RoomExtension.cs",
               "RelativeDocumentMoniker": "DomainFramework\\Extensions\\RoomExtension.cs",
@@ -196,7 +209,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "NavigateToRoomManagementCommand.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\WPFMajani\\Commands\\NavigateToRoomManagementCommand.cs",
               "RelativeDocumentMoniker": "WPFMajani\\Commands\\NavigateToRoomManagementCommand.cs",
@@ -208,7 +221,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Repository.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\MajaniRepository\\Repository.cs",
               "RelativeDocumentMoniker": "MajaniRepository\\Repository.cs",
@@ -220,7 +233,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\WPFMajani\\appsettings.json",
               "RelativeDocumentMoniker": "WPFMajani\\appsettings.json",
@@ -228,12 +241,11 @@
               "RelativeToolTip": "WPFMajani\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAADrAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-26T05:52:44.099Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T05:52:44.099Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "GetRoomByNumber.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\DomainFramework\\Queries\\GetRoomByNumber.cs",
               "RelativeDocumentMoniker": "DomainFramework\\Queries\\GetRoomByNumber.cs",
@@ -245,7 +257,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "CreateRoom.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\DomainFramework\\Commands\\CreateRoom.cs",
               "RelativeDocumentMoniker": "DomainFramework\\Commands\\CreateRoom.cs",
@@ -257,7 +269,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "UpdateRoom.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\DomainFramework\\Commands\\UpdateRoom.cs",
               "RelativeDocumentMoniker": "DomainFramework\\Commands\\UpdateRoom.cs",
@@ -269,7 +281,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "DeleteRoom.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\DomainFramework\\Commands\\DeleteRoom.cs",
               "RelativeDocumentMoniker": "DomainFramework\\Commands\\DeleteRoom.cs",
@@ -281,7 +293,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "GetAllRooms.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\DomainFramework\\Queries\\GetAllRooms.cs",
               "RelativeDocumentMoniker": "DomainFramework\\Queries\\GetAllRooms.cs",
@@ -290,18 +302,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-27T01:34:05.68Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\WPFMajani\\App.xaml.cs",
-              "RelativeDocumentMoniker": "WPFMajani\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\WPFMajani\\App.xaml.cs",
-              "RelativeToolTip": "WPFMajani\\App.xaml.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAADwvyQAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T06:17:04.188Z"
             },
             {
               "$type": "Document",

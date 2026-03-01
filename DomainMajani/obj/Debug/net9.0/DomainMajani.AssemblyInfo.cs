@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DomainMajani")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c26cb4d635b6f80341e4761840d99f3ad7f3d911")]
 [assembly: System.Reflection.AssemblyProductAttribute("DomainMajani")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DomainMajani")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

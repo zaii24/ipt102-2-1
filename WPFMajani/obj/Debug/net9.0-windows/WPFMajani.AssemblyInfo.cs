@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WPFMajani")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c26cb4d635b6f80341e4761840d99f3ad7f3d911")]
 [assembly: System.Reflection.AssemblyProductAttribute("WPFMajani")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WPFMajani")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FrameworkMajani")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c26cb4d635b6f80341e4761840d99f3ad7f3d911")]
 [assembly: System.Reflection.AssemblyProductAttribute("FrameworkMajani")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FrameworkMajani")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

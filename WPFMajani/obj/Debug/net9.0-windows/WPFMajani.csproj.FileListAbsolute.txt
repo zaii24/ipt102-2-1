@@ -105,3 +105,4 @@ C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\WPFMajani\bin\Debug
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\WPFMajani\bin\Debug\net9.0-windows\MajaniRepository.pdb
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\WPFMajani\obj\Debug\net9.0-windows\WPFMajani.csproj.Up2Date
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\WPFMajani\bin\Debug\net9.0-windows\appsettings.json
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\WPFMajani\obj\Debug\net9.0-windows\WPFMajani.sourcelink.json

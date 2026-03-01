@@ -15,3 +15,4 @@ C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\DomainFramework\obj
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\DomainFramework\obj\Debug\net9.0\refint\FrameworkMajani.dll
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajani.pdb
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\DomainFramework\obj\Debug\net9.0\ref\FrameworkMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajani.sourcelink.json

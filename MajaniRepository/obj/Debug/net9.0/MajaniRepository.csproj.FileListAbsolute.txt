@@ -13,3 +13,4 @@ C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\MajaniRepository\ob
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\MajaniRepository\obj\Debug\net9.0\refint\MajaniRepository.dll
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\MajaniRepository\obj\Debug\net9.0\MajaniRepository.pdb
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\MajaniRepository\obj\Debug\net9.0\ref\MajaniRepository.dll
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\MajaniRepository\obj\Debug\net9.0\MajaniRepository.sourcelink.json
