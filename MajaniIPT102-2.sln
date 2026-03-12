@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MajaniRepository", "MajaniR
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPFMajani", "WPFMajani\WPFMajani.csproj", "{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp_Rooms", "BlazorApp_Rooms\BlazorApp_Rooms.csproj", "{A94AA19C-9F05-42D5-9464-E0D23188C596}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -41,6 +43,10 @@ Global
 		{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A94AA19C-9F05-42D5-9464-E0D23188C596}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A94AA19C-9F05-42D5-9464-E0D23188C596}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A94AA19C-9F05-42D5-9464-E0D23188C596}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A94AA19C-9F05-42D5-9464-E0D23188C596}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

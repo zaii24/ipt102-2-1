@@ -8,3 +8,9 @@ C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\RoomData\obj\Debug\
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\RoomData\obj\Debug\refactor.xml
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\RoomData\obj\Debug\postdeploy.sql
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\RoomData\obj\Debug\predeploy.sql
+C:\Users\LENOVO\Desktop\IPT102-2\RoomData\bin\Debug\RoomData.dacpac
+C:\Users\LENOVO\Desktop\IPT102-2\RoomData\bin\Debug\RoomData.dll
+C:\Users\LENOVO\Desktop\IPT102-2\RoomData\bin\Debug\RoomData.pdb
+C:\Users\LENOVO\Desktop\IPT102-2\RoomData\obj\Debug\RoomData.sqlproj.AssemblyReference.cache
+C:\Users\LENOVO\Desktop\IPT102-2\RoomData\obj\Debug\RoomData.dll
+C:\Users\LENOVO\Desktop\IPT102-2\RoomData\obj\Debug\RoomData.pdb

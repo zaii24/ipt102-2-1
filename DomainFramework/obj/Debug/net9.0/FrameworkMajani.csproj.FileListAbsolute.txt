@@ -16,3 +16,21 @@ C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\DomainFramework\obj
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajani.pdb
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\DomainFramework\obj\Debug\net9.0\ref\FrameworkMajani.dll
 C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajani.sourcelink.json
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\bin\Debug\net9.0\FrameworkMajani.deps.json
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\bin\Debug\net9.0\FrameworkMajani.dll
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\bin\Debug\net9.0\FrameworkMajani.pdb
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\bin\Debug\net9.0\DomainMajani.dll
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\bin\Debug\net9.0\MajaniRepository.dll
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\bin\Debug\net9.0\DomainMajani.pdb
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\bin\Debug\net9.0\MajaniRepository.pdb
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajani.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajani.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajani.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajani.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajani.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajani.sourcelink.json
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\Framewor.19BA697B.Up2Date
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajani.dll
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\refint\FrameworkMajani.dll
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajani.pdb
+C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\ref\FrameworkMajani.dll

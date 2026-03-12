@@ -2923,23 +2923,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Administrator\\.nuget\\packages\\": {},
+    "C:\\Users\\LENOVO\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\WPFMajani\\WPFMajani.csproj",
+      "projectUniqueName": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\WPFMajani.csproj",
       "projectName": "WPFMajani",
-      "projectPath": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\WPFMajani\\WPFMajani.csproj",
-      "packagesPath": "C:\\Users\\Administrator\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\WPFMajani\\obj\\",
+      "projectPath": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\WPFMajani.csproj",
+      "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Administrator\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\LENOVO\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -2955,14 +2955,14 @@
         "net9.0-windows7.0": {
           "targetAlias": "net9.0-windows",
           "projectReferences": {
-            "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\DomainFramework\\FrameworkMajani.csproj": {
-              "projectPath": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\DomainFramework\\FrameworkMajani.csproj"
+            "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\FrameworkMajani.csproj": {
+              "projectPath": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\FrameworkMajani.csproj"
             },
-            "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\DomainMajani\\DomainMajani.csproj": {
-              "projectPath": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\DomainMajani\\DomainMajani.csproj"
+            "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainMajani\\DomainMajani.csproj": {
+              "projectPath": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainMajani\\DomainMajani.csproj"
             },
-            "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\MajaniRepository\\MajaniRepository.csproj": {
-              "projectPath": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\MajaniIPT102-2\\MajaniRepository\\MajaniRepository.csproj"
+            "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\MajaniRepository\\MajaniRepository.csproj": {
+              "projectPath": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\MajaniRepository\\MajaniRepository.csproj"
             }
           }
         }
