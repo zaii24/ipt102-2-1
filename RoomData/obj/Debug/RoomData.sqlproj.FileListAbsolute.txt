@@ -14,3 +14,9 @@ C:\Users\LENOVO\Desktop\IPT102-2\RoomData\bin\Debug\RoomData.pdb
 C:\Users\LENOVO\Desktop\IPT102-2\RoomData\obj\Debug\RoomData.sqlproj.AssemblyReference.cache
 C:\Users\LENOVO\Desktop\IPT102-2\RoomData\obj\Debug\RoomData.dll
 C:\Users\LENOVO\Desktop\IPT102-2\RoomData\obj\Debug\RoomData.pdb
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\RoomData\bin\Debug\RoomData.dacpac
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\RoomData\bin\Debug\RoomData.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\RoomData\bin\Debug\RoomData.pdb
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\RoomData\obj\Debug\RoomData.sqlproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\RoomData\obj\Debug\RoomData.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\RoomData\obj\Debug\RoomData.pdb

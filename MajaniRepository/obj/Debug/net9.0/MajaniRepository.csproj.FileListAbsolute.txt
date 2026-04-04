@@ -30,3 +30,19 @@ C:\Users\LENOVO\Desktop\IPT102-2\MajaniRepository\obj\Debug\net9.0\MajaniReposit
 C:\Users\LENOVO\Desktop\IPT102-2\MajaniRepository\obj\Debug\net9.0\refint\MajaniRepository.dll
 C:\Users\LENOVO\Desktop\IPT102-2\MajaniRepository\obj\Debug\net9.0\MajaniRepository.pdb
 C:\Users\LENOVO\Desktop\IPT102-2\MajaniRepository\obj\Debug\net9.0\ref\MajaniRepository.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\bin\Debug\net9.0\MajaniRepository.deps.json
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\bin\Debug\net9.0\MajaniRepository.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\bin\Debug\net9.0\MajaniRepository.pdb
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\bin\Debug\net9.0\DomainMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\bin\Debug\net9.0\DomainMajani.pdb
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\obj\Debug\net9.0\MajaniRepository.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\obj\Debug\net9.0\MajaniRepository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\obj\Debug\net9.0\MajaniRepository.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\obj\Debug\net9.0\MajaniRepository.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\obj\Debug\net9.0\MajaniRepository.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\obj\Debug\net9.0\MajaniRepository.sourcelink.json
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\obj\Debug\net9.0\MajaniRe.FFF36317.Up2Date
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\obj\Debug\net9.0\MajaniRepository.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\obj\Debug\net9.0\refint\MajaniRepository.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\obj\Debug\net9.0\MajaniRepository.pdb
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\MajaniRepository\obj\Debug\net9.0\ref\MajaniRepository.dll

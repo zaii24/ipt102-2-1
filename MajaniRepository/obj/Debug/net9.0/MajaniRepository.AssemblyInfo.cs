@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MajaniRepository")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f1ca5586632db858e0572d7a4a4a6fefbfd4eaaa")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bf4663e9c5fb2bb5a639a0234cfc6dc570c1fa11")]
 [assembly: System.Reflection.AssemblyProductAttribute("MajaniRepository")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MajaniRepository")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1617,23 +1617,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\LENOVO\\.nuget\\packages\\": {},
+    "C:\\Users\\Administrator\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\BlazorApp_Rooms.csproj",
+      "projectUniqueName": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\BlazorApp_Rooms\\BlazorApp_Rooms.csproj",
       "projectName": "BlazorApp_Rooms",
-      "projectPath": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\BlazorApp_Rooms.csproj",
-      "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\obj\\",
+      "projectPath": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\BlazorApp_Rooms\\BlazorApp_Rooms.csproj",
+      "packagesPath": "C:\\Users\\Administrator\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\BlazorApp_Rooms\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\LENOVO\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Administrator\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -1649,14 +1649,14 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\FrameworkMajani.csproj": {
-              "projectPath": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\FrameworkMajani.csproj"
+            "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\FrameworkMajani.csproj": {
+              "projectPath": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\FrameworkMajani.csproj"
             },
-            "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainMajani\\DomainMajani.csproj": {
-              "projectPath": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainMajani\\DomainMajani.csproj"
+            "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainMajani\\DomainMajani.csproj": {
+              "projectPath": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainMajani\\DomainMajani.csproj"
             },
-            "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\MajaniRepository\\MajaniRepository.csproj": {
-              "projectPath": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\MajaniRepository\\MajaniRepository.csproj"
+            "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\MajaniRepository\\MajaniRepository.csproj": {
+              "projectPath": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\MajaniRepository\\MajaniRepository.csproj"
             }
           }
         }

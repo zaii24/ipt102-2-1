@@ -1,109 +1,168 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\",
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\blazorapp_rooms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|solutionrelative:blazorapp_rooms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\blazorapp_rooms\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|solutionrelative:blazorapp_rooms\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\blazorapp_rooms\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|solutionrelative:blazorapp_rooms\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\blazorapp_rooms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|solutionrelative:blazorapp_rooms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\blazorapp_rooms\\components\\pages\\rooms.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|solutionrelative:blazorapp_rooms\\components\\pages\\rooms.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\blazorapp_rooms\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|solutionrelative:blazorapp_rooms\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorMajani\\Components\\Layout\\NavMenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BlazorMajani\\Components\\Layout\\NavMenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\components\\pages\\rooms.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\components\\pages\\rooms.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\blazorapp_rooms\\blazorapp_rooms.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{A94AA19C-9F05-42D5-9464-E0D23188C596}|BlazorApp_Rooms\\BlazorApp_Rooms.csproj|solutionrelative:blazorapp_rooms\\blazorapp_rooms.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\commands\\getroombynumbercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\commands\\getroombynumbercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\commands\\deleteroomcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\commands\\deleteroomcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\components\\pages\\auth.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\components\\pages\\auth.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\commands\\commandbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\commands\\commandbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{77D550D8-E891-42E4-88EA-EF2C6B82F215}|MajaniRepository\\MajaniRepository.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\majanirepository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{77D550D8-E891-42E4-88EA-EF2C6B82F215}|MajaniRepository\\MajaniRepository.csproj|solutionrelative:majanirepository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\domainframework\\queries\\getroombynumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\queries\\getroombynumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\wpfmajani.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\wpfmajani.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\domainframework\\queries\\getallrooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\rooms_blazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\rooms_blazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\GetRoomByNumber.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|solutionrelative:RoomData\\StoredProcedures\\GetRoomByNumber.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\GetAllRooms.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|solutionrelative:RoomData\\StoredProcedures\\GetAllRooms.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\CreateRoom.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|solutionrelative:RoomData\\StoredProcedures\\CreateRoom.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\domainframework\\queries\\getallrooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\queries\\getallrooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\domainframework\\extensions\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\extensions\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\domainframework\\extensions\\roomextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\extensions\\roomextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\domainframework\\commands\\deleteroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\commands\\deleteroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\data\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\data\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\domainframework\\commands\\updateroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\commands\\updateroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\rooms_blazor\\data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F51F683-C9D9-40C0-AC94-FF1A115F9587}|Rooms_Blazor\\Rooms_Blazor.csproj|solutionrelative:rooms_blazor\\data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\domainframework\\commands\\createroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\commands\\createroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/101Room/True/SqlTable/dbo.RoomData.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\commands\\navigatetoroommanagementcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\BlazorMajani\\Components\\Layout\\NavMenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BlazorMajani\\Components\\Layout\\NavMenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\commands\\getroombynumbercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\commands\\getroombynumbercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\commands\\deleteroomcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\commands\\deleteroomcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\commands\\commandbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\commands\\commandbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77D550D8-E891-42E4-88EA-EF2C6B82F215}|MajaniRepository\\MajaniRepository.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\majanirepository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77D550D8-E891-42E4-88EA-EF2C6B82F215}|MajaniRepository\\MajaniRepository.csproj|solutionrelative:majanirepository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\domainframework\\queries\\getroombynumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\queries\\getroombynumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\domainframework\\extensions\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\extensions\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\domainframework\\extensions\\roomextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\extensions\\roomextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\domainframework\\commands\\deleteroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\commands\\deleteroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\domainframework\\commands\\updateroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\commands\\updateroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\domainframework\\commands\\createroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3D1D51-5772-49CA-B571-A2C8906A0AF0}|DomainFramework\\FrameworkMajani.csproj|solutionrelative:domainframework\\commands\\createroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\commands\\navigatetoroommanagementcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\commands\\navigatetoroommanagementcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/1Room/True/SqlTable/dbo.RoomData.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Desktop\\IPT102-2\\SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Desktop\\IPT102-2\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\GetAllRooms.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
-      "RelativeMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|solutionrelative:RoomData\\StoredProcedures\\GetAllRooms.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/2ROOM/True/SqlTable/dbo.RoomData.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
@@ -112,44 +171,36 @@
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/2ROOM/True/SqlTable/dbo.Room.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\viewmodels\\manageroomviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\viewmodels\\manageroomviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\viewmodels\\manageroomviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\commands\\loadroomscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\commands\\loadroomscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\commands\\loadroomscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\GetRoomByNumber.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
-      "RelativeMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|solutionrelative:RoomData\\StoredProcedures\\GetRoomByNumber.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\views\\manageroom.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\views\\manageroom.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\views\\manageroom.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\views\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\views\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\views\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\commands\\updateroomcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\commands\\updateroomcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\commands\\updateroomcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\DeleteRoom.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "AbsoluteMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\DeleteRoom.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
       "RelativeMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|solutionrelative:RoomData\\StoredProcedures\\DeleteRoom.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\UpdateRoom.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "AbsoluteMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\UpdateRoom.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
       "RelativeMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|solutionrelative:RoomData\\StoredProcedures\\UpdateRoom.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\CreateRoom.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
-      "RelativeMoniker": "D:0:0:{5DAF4AE3-3BAA-4038-96C8-FE264A127481}|RoomData\\RoomData.sqlproj|solutionrelative:RoomData\\StoredProcedures\\CreateRoom.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\AppData\\Local\\Temp\\dzb55pnm..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
@@ -158,59 +209,47 @@
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Room1/True/SqlTable/dbo.Room.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\views\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\views\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\views\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\commands\\opennavigatetoroommanagementcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\commands\\opennavigatetoroommanagementcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\commands\\opennavigatetoroommanagementcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\AppData\\Local\\Temp\\.vsdbgsrc\\6b2dfb9d5e4949b718ee78fa9415cabf37518e9447a2764ba224d240518b710f\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{25CBB05D-A71D-405B-9510-8085FC8D271E}|DomainMajani\\DomainMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\domainmajani\\models\\roommodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{25CBB05D-A71D-405B-9510-8085FC8D271E}|DomainMajani\\DomainMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\domainmajani\\models\\roommodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{25CBB05D-A71D-405B-9510-8085FC8D271E}|DomainMajani\\DomainMajani.csproj|solutionrelative:domainmajani\\models\\roommodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\stores\\navigationstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\stores\\navigationstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\stores\\navigationstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\services\\navigationstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\services\\navigationstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\services\\navigationstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\services\\inavigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\services\\inavigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\services\\inavigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\views\\mainview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\administrator\\desktop\\new folder (3)\\new folder\\zoeipt102\\wpfmajani\\views\\mainview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\views\\mainview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|c:\\users\\lenovo\\desktop\\ipt102-2\\wpfmajani\\wpfmajani.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{8C3721BE-8260-4E29-BFED-4D4AA9D353E5}|WPFMajani\\WPFMajani.csproj|solutionrelative:wpfmajani\\wpfmajani.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Desktop\\IPT102-2\\SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Desktop\\IPT102-2\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
     }
   ],
   "DocumentGroupContainers": [
@@ -224,293 +263,459 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Home.razor",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\Components\\Pages\\Home.razor",
-              "RelativeDocumentMoniker": "BlazorApp_Rooms\\Components\\Pages\\Home.razor",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\Components\\Pages\\Home.razor",
-              "RelativeToolTip": "BlazorApp_Rooms\\Components\\Pages\\Home.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-11T13:34:57.095Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MainLayout.razor",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\Components\\Layout\\MainLayout.razor",
-              "RelativeDocumentMoniker": "BlazorApp_Rooms\\Components\\Layout\\MainLayout.razor",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\Components\\Layout\\MainLayout.razor",
-              "RelativeToolTip": "BlazorApp_Rooms\\Components\\Layout\\MainLayout.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-11T13:34:32.28Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "NavMenu.razor",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\Components\\Layout\\NavMenu.razor",
-              "RelativeDocumentMoniker": "BlazorApp_Rooms\\Components\\Layout\\NavMenu.razor",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\Components\\Layout\\NavMenu.razor",
-              "RelativeToolTip": "BlazorApp_Rooms\\Components\\Layout\\NavMenu.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Title": "Weather.razor",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Components\\Pages\\Weather.razor",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Pages\\Weather.razor",
+              "RelativeToolTip": "Rooms_Blazor\\Components\\Pages\\Weather.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-11T13:30:43.6Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-04T08:55:49.919Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Rooms.razor",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\Components\\Pages\\Rooms.razor",
-              "RelativeDocumentMoniker": "BlazorApp_Rooms\\Components\\Pages\\Rooms.razor",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\Components\\Pages\\Rooms.razor",
-              "RelativeToolTip": "BlazorApp_Rooms\\Components\\Pages\\Rooms.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOIAAAABAAAAAAAAAA==",
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Components\\_Imports.razor",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\_Imports.razor",
+              "RelativeToolTip": "Rooms_Blazor\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-11T13:30:10.009Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-31T11:15:49.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\App.razor",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\App.razor",
+              "RelativeToolTip": "Rooms_Blazor\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T11:15:52.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Routes.razor",
+              "RelativeToolTip": "Rooms_Blazor\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T11:15:53.545Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\Program.cs",
-              "RelativeDocumentMoniker": "BlazorApp_Rooms\\Program.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\Program.cs",
-              "RelativeToolTip": "BlazorApp_Rooms\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Program.cs",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Program.cs*",
+              "RelativeToolTip": "Rooms_Blazor\\Program.cs*",
+              "ViewState": "AgIAADsAAAAAAAAAAADwv00AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T13:23:06.292Z",
+              "WhenOpened": "2026-04-04T09:10:43.681Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\appsettings.json",
-              "RelativeDocumentMoniker": "BlazorApp_Rooms\\appsettings.json",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\appsettings.json",
-              "RelativeToolTip": "BlazorApp_Rooms\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\appsettings.json",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\appsettings.json",
+              "RelativeToolTip": "Rooms_Blazor\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-11T13:21:22.234Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "BlazorApp_Rooms",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\BlazorApp_Rooms.csproj",
-              "RelativeDocumentMoniker": "BlazorApp_Rooms\\BlazorApp_Rooms.csproj",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorApp_Rooms\\BlazorApp_Rooms.csproj",
-              "RelativeToolTip": "BlazorApp_Rooms\\BlazorApp_Rooms.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-11T13:18:05.034Z",
+              "WhenOpened": "2026-04-04T09:11:09.006Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "NavMenu.razor",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorMajani\\Components\\Layout\\NavMenu.razor",
-              "RelativeDocumentMoniker": "BlazorMajani\\Components\\Layout\\NavMenu.razor",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\BlazorMajani\\Components\\Layout\\NavMenu.razor",
-              "RelativeToolTip": "BlazorMajani\\Components\\Layout\\NavMenu.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Title": "Rooms.razor",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Pages\\Rooms.razor",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Components\\Pages\\Rooms.razor",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Pages\\Rooms.razor",
+              "RelativeToolTip": "Rooms_Blazor\\Components\\Pages\\Rooms.razor",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-11T13:17:43.834Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-04T09:05:42.252Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "RoomExtension.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Extensions\\RoomExtension.cs",
-              "RelativeDocumentMoniker": "DomainFramework\\Extensions\\RoomExtension.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Extensions\\RoomExtension.cs",
-              "RelativeToolTip": "DomainFramework\\Extensions\\RoomExtension.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T05:40:21.809Z",
-              "EditorCaption": ""
+              "DocumentIndex": 7,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Rooms_Blazor\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T11:16:05.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Error.razor",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Pages\\Error.razor",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Components\\Pages\\Error.razor",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Pages\\Error.razor",
+              "RelativeToolTip": "Rooms_Blazor\\Components\\Pages\\Error.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T11:16:04.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Components\\Pages\\Counter.razor",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Pages\\Counter.razor",
+              "RelativeToolTip": "Rooms_Blazor\\Components\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T11:16:01.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Auth.razor",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Pages\\Auth.razor",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Components\\Pages\\Auth.razor",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Pages\\Auth.razor",
+              "RelativeToolTip": "Rooms_Blazor\\Components\\Pages\\Auth.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T11:16:00.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Rooms_Blazor\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T11:16:13.129Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "Repository.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\MajaniRepository\\Repository.cs",
-              "RelativeDocumentMoniker": "MajaniRepository\\Repository.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\MajaniRepository\\Repository.cs",
-              "RelativeToolTip": "MajaniRepository\\Repository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-27T02:05:07.779Z",
-              "EditorCaption": ""
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Rooms_Blazor\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T11:16:10.521Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "GetRoomByNumber.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Queries\\GetRoomByNumber.cs",
-              "RelativeDocumentMoniker": "DomainFramework\\Queries\\GetRoomByNumber.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Queries\\GetRoomByNumber.cs",
-              "RelativeToolTip": "DomainFramework\\Queries\\GetRoomByNumber.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBMAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T05:36:07.265Z",
-              "EditorCaption": ""
+              "Title": "WPFMajani.csproj",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\WPFMajani.csproj",
+              "RelativeDocumentMoniker": "WPFMajani\\WPFMajani.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\WPFMajani.csproj",
+              "RelativeToolTip": "WPFMajani\\WPFMajani.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-26T05:50:02.226Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "DeleteRoom.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Commands\\DeleteRoom.cs",
-              "RelativeDocumentMoniker": "DomainFramework\\Commands\\DeleteRoom.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Commands\\DeleteRoom.cs",
-              "RelativeToolTip": "DomainFramework\\Commands\\DeleteRoom.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T05:36:52.429Z",
+              "DocumentIndex": 15,
+              "Title": "GetRoomByNumber.sql",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\GetRoomByNumber.sql",
+              "RelativeDocumentMoniker": "RoomData\\StoredProcedures\\GetRoomByNumber.sql",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\GetRoomByNumber.sql\r\n(localdb)\\ProjectModels.RoomData_3\r\n(LAPTOP-NM03T6L6\\Administrator)",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-26T11:25:30.189Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "GetAllRooms.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Queries\\GetAllRooms.cs",
-              "RelativeDocumentMoniker": "DomainFramework\\Queries\\GetAllRooms.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Queries\\GetAllRooms.cs",
-              "RelativeToolTip": "DomainFramework\\Queries\\GetAllRooms.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-27T01:34:05.68Z",
-              "EditorCaption": ""
+              "Title": "Rooms_Blazor.csproj",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Rooms_Blazor.csproj",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Rooms_Blazor.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Rooms_Blazor.csproj",
+              "RelativeToolTip": "Rooms_Blazor\\Rooms_Blazor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-04T09:24:42.909Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "StringExtension.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Extensions\\StringExtension.cs",
-              "RelativeDocumentMoniker": "DomainFramework\\Extensions\\StringExtension.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Extensions\\StringExtension.cs",
-              "RelativeToolTip": "DomainFramework\\Extensions\\StringExtension.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 20,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Rooms_Blazor\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T05:40:40.443Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-04T09:19:49.362Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "CommandBase.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\CommandBase.cs",
-              "RelativeDocumentMoniker": "WPFMajani\\Commands\\CommandBase.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\CommandBase.cs",
-              "RelativeToolTip": "WPFMajani\\Commands\\CommandBase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T06:02:03.569Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "DeleteRoomCommand.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\DeleteRoomCommand.cs",
-              "RelativeDocumentMoniker": "WPFMajani\\Commands\\DeleteRoomCommand.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\DeleteRoomCommand.cs",
-              "RelativeToolTip": "WPFMajani\\Commands\\DeleteRoomCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T06:02:32.106Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "GetRoomByNumberCommand.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\GetRoomByNumberCommand.cs",
-              "RelativeDocumentMoniker": "WPFMajani\\Commands\\GetRoomByNumberCommand.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\GetRoomByNumberCommand.cs",
-              "RelativeToolTip": "WPFMajani\\Commands\\GetRoomByNumberCommand.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAwDAAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T06:02:54.909Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "UpdateRoom.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Commands\\UpdateRoom.cs",
-              "RelativeDocumentMoniker": "DomainFramework\\Commands\\UpdateRoom.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Commands\\UpdateRoom.cs",
-              "RelativeToolTip": "DomainFramework\\Commands\\UpdateRoom.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T05:37:01.22Z",
+              "DocumentIndex": 16,
+              "Title": "GetAllRooms.sql",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\GetAllRooms.sql",
+              "RelativeDocumentMoniker": "RoomData\\StoredProcedures\\GetAllRooms.sql",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\GetAllRooms.sql\r\n(localdb)\\ProjectModels.RoomData_3\r\n(LAPTOP-NM03T6L6\\Administrator)",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-27T01:34:49.661Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
-              "Title": "CreateRoom.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Commands\\CreateRoom.cs",
-              "RelativeDocumentMoniker": "DomainFramework\\Commands\\CreateRoom.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainFramework\\Commands\\CreateRoom.cs",
-              "RelativeToolTip": "DomainFramework\\Commands\\CreateRoom.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAawB4AAAAAAAAAAAAAAA==",
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Data\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "Rooms_Blazor\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T05:36:42.367Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-04T09:20:08.79Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\App.xaml.cs",
-              "RelativeDocumentMoniker": "WPFMajani\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\App.xaml.cs",
-              "RelativeToolTip": "WPFMajani\\App.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKgAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T06:17:04.188Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\appsettings.json",
-              "RelativeDocumentMoniker": "WPFMajani\\appsettings.json",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\appsettings.json",
-              "RelativeToolTip": "WPFMajani\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAADrAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-26T05:52:44.099Z",
+              "DocumentIndex": 17,
+              "Title": "CreateRoom.sql",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\CreateRoom.sql",
+              "RelativeDocumentMoniker": "RoomData\\StoredProcedures\\CreateRoom.sql",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\CreateRoom.sql\r\n(localdb)\\ProjectModels.RoomData_3\r\n(LAPTOP-NM03T6L6\\Administrator)",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-26T08:16:48.313Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 21,
-              "Title": "NavigateToRoomManagementCommand.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\NavigateToRoomManagementCommand.cs",
-              "RelativeDocumentMoniker": "WPFMajani\\Commands\\NavigateToRoomManagementCommand.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\NavigateToRoomManagementCommand.cs",
-              "RelativeToolTip": "WPFMajani\\Commands\\NavigateToRoomManagementCommand.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAawE0AAAAPAAAAAAAAAA==",
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Rooms_Blazor\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T06:07:29.525Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-04T09:19:30.698Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 22,
+              "Title": "00000000000000_CreateIdentitySchema.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "RelativeDocumentMoniker": "Rooms_Blazor\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\Rooms_Blazor\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "RelativeToolTip": "Rooms_Blazor\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:19:20.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetAllRooms.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Queries\\GetAllRooms.cs",
+              "RelativeDocumentMoniker": "DomainFramework\\Queries\\GetAllRooms.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Queries\\GetAllRooms.cs",
+              "RelativeToolTip": "DomainFramework\\Queries\\GetAllRooms.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T01:34:05.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "dbo.RoomData.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/101Room/True/SqlTable/dbo.RoomData.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/101Room/True/SqlTable/dbo.RoomData.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-31T09:43:01.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\BlazorMajani\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "BlazorMajani\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\BlazorMajani\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "BlazorMajani\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T13:17:43.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\appsettings.json",
+              "RelativeDocumentMoniker": "WPFMajani\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\appsettings.json",
+              "RelativeToolTip": "WPFMajani\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAADmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-26T05:52:44.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WPFMajani\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\App.xaml.cs",
+              "RelativeToolTip": "WPFMajani\\App.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAKgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T06:17:04.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RoomExtension.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Extensions\\RoomExtension.cs",
+              "RelativeDocumentMoniker": "DomainFramework\\Extensions\\RoomExtension.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Extensions\\RoomExtension.cs",
+              "RelativeToolTip": "DomainFramework\\Extensions\\RoomExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T05:40:21.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\MajaniRepository\\Repository.cs",
+              "RelativeDocumentMoniker": "MajaniRepository\\Repository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\MajaniRepository\\Repository.cs",
+              "RelativeToolTip": "MajaniRepository\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T02:05:07.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GetRoomByNumber.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Queries\\GetRoomByNumber.cs",
+              "RelativeDocumentMoniker": "DomainFramework\\Queries\\GetRoomByNumber.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Queries\\GetRoomByNumber.cs",
+              "RelativeToolTip": "DomainFramework\\Queries\\GetRoomByNumber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T05:36:07.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DeleteRoom.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Commands\\DeleteRoom.cs",
+              "RelativeDocumentMoniker": "DomainFramework\\Commands\\DeleteRoom.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Commands\\DeleteRoom.cs",
+              "RelativeToolTip": "DomainFramework\\Commands\\DeleteRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T05:36:52.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "StringExtension.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Extensions\\StringExtension.cs",
+              "RelativeDocumentMoniker": "DomainFramework\\Extensions\\StringExtension.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Extensions\\StringExtension.cs",
+              "RelativeToolTip": "DomainFramework\\Extensions\\StringExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T05:40:40.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CommandBase.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\CommandBase.cs",
+              "RelativeDocumentMoniker": "WPFMajani\\Commands\\CommandBase.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\CommandBase.cs",
+              "RelativeToolTip": "WPFMajani\\Commands\\CommandBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T06:02:03.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DeleteRoomCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\DeleteRoomCommand.cs",
+              "RelativeDocumentMoniker": "WPFMajani\\Commands\\DeleteRoomCommand.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\DeleteRoomCommand.cs",
+              "RelativeToolTip": "WPFMajani\\Commands\\DeleteRoomCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T06:02:32.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GetRoomByNumberCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\GetRoomByNumberCommand.cs",
+              "RelativeDocumentMoniker": "WPFMajani\\Commands\\GetRoomByNumberCommand.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\GetRoomByNumberCommand.cs",
+              "RelativeToolTip": "WPFMajani\\Commands\\GetRoomByNumberCommand.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwDAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T06:02:54.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UpdateRoom.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Commands\\UpdateRoom.cs",
+              "RelativeDocumentMoniker": "DomainFramework\\Commands\\UpdateRoom.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Commands\\UpdateRoom.cs",
+              "RelativeToolTip": "DomainFramework\\Commands\\UpdateRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T05:37:01.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CreateRoom.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Commands\\CreateRoom.cs",
+              "RelativeDocumentMoniker": "DomainFramework\\Commands\\CreateRoom.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainFramework\\Commands\\CreateRoom.cs",
+              "RelativeToolTip": "DomainFramework\\Commands\\CreateRoom.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAawB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T05:36:42.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "NavigateToRoomManagementCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\NavigateToRoomManagementCommand.cs",
+              "RelativeDocumentMoniker": "WPFMajani\\Commands\\NavigateToRoomManagementCommand.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\NavigateToRoomManagementCommand.cs",
+              "RelativeToolTip": "WPFMajani\\Commands\\NavigateToRoomManagementCommand.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAawE0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T06:07:29.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
               "Title": "dbo.RoomData.sql",
               "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/1Room/True/SqlTable/dbo.RoomData.sql",
               "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/1Room/True/SqlTable/dbo.RoomData.sql",
@@ -519,20 +724,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 44,
               "Title": "LoadRoomsCommand.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\LoadRoomsCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\LoadRoomsCommand.cs",
               "RelativeDocumentMoniker": "WPFMajani\\Commands\\LoadRoomsCommand.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\LoadRoomsCommand.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\LoadRoomsCommand.cs",
               "RelativeToolTip": "WPFMajani\\Commands\\LoadRoomsCommand.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-27T01:33:46.276Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-27T01:33:46.276Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 41,
               "Title": "dbo.RoomData.sql",
               "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/2ROOM/True/SqlTable/dbo.RoomData.sql",
               "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/2ROOM/True/SqlTable/dbo.RoomData.sql",
@@ -541,42 +745,30 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "GetAllRooms.sql",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\GetAllRooms.sql",
-              "RelativeDocumentMoniker": "RoomData\\StoredProcedures\\GetAllRooms.sql",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\GetAllRooms.sql\r\n(localdb)\\ProjectModels.RoomData_3\r\n(SMURFIIES\\LENOVO)",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-02-27T01:34:49.661Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "SQLQuery2.sql ",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\SQLQuery2.sql",
+              "DocumentIndex": 39,
+              "Title": "SQLQuery2.sql",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\SQLQuery2.sql",
               "RelativeDocumentMoniker": "SQLQuery2.sql",
-              "ToolTip": "SQLQuery2.sql ",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\SQLQuery2.sql",
+              "RelativeToolTip": "SQLQuery2.sql",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-02-27T01:55:10.399Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-27T01:55:10.399Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 43,
               "Title": "ManageRoomViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\ViewModels\\ManageRoomViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\ViewModels\\ManageRoomViewModel.cs",
               "RelativeDocumentMoniker": "WPFMajani\\ViewModels\\ManageRoomViewModel.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\ViewModels\\ManageRoomViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\ViewModels\\ManageRoomViewModel.cs",
               "RelativeToolTip": "WPFMajani\\ViewModels\\ManageRoomViewModel.cs",
               "ViewState": "AgIAABkAAAAAAAAAAAA0wBEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T05:58:56.585Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T05:58:56.585Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 42,
               "Title": "dbo.Room.sql",
               "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/2ROOM/True/SqlTable/dbo.Room.sql",
               "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/2ROOM/True/SqlTable/dbo.Room.sql",
@@ -585,111 +777,85 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "SQLQuery1.sql ",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\SQLQuery1.sql",
+              "DocumentIndex": 40,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\SQLQuery1.sql",
               "RelativeDocumentMoniker": "SQLQuery1.sql",
-              "ToolTip": "SQLQuery1.sql ",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\SQLQuery1.sql",
+              "RelativeToolTip": "SQLQuery1.sql",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-02-27T01:49:18.003Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-27T01:49:18.003Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 48,
               "Title": "UpdateRoomCommand.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\UpdateRoomCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\UpdateRoomCommand.cs",
               "RelativeDocumentMoniker": "WPFMajani\\Commands\\UpdateRoomCommand.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\UpdateRoomCommand.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\UpdateRoomCommand.cs",
               "RelativeToolTip": "WPFMajani\\Commands\\UpdateRoomCommand.cs",
               "ViewState": "AgIAAEoAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T06:08:10.047Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T06:08:10.047Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 45,
               "Title": "ManageRoom.xaml",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Views\\ManageRoom.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Views\\ManageRoom.xaml",
               "RelativeDocumentMoniker": "WPFMajani\\Views\\ManageRoom.xaml",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Views\\ManageRoom.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Views\\ManageRoom.xaml",
               "RelativeToolTip": "WPFMajani\\Views\\ManageRoom.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-26T05:57:51.177Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T05:57:51.177Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "GetRoomByNumber.sql",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\GetRoomByNumber.sql",
-              "RelativeDocumentMoniker": "RoomData\\StoredProcedures\\GetRoomByNumber.sql",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\GetRoomByNumber.sql\r\n(localdb)\\ProjectModels.RoomData_3\r\n(SMURFIIES\\LENOVO)",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-02-26T11:25:30.189Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 47,
               "Title": "MainView.xaml",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Views\\MainView.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Views\\MainView.xaml",
               "RelativeDocumentMoniker": "WPFMajani\\Views\\MainView.xaml",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Views\\MainView.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Views\\MainView.xaml",
               "RelativeToolTip": "WPFMajani\\Views\\MainView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-26T05:54:16.208Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T05:54:16.208Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 46,
               "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\App.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\App.xaml",
               "RelativeDocumentMoniker": "WPFMajani\\App.xaml",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\App.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\App.xaml",
               "RelativeToolTip": "WPFMajani\\App.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-26T07:06:44.174Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T07:06:44.174Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "CreateRoom.sql",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\CreateRoom.sql",
-              "RelativeDocumentMoniker": "RoomData\\StoredProcedures\\CreateRoom.sql",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\CreateRoom.sql\r\n(localdb)\\ProjectModels.RoomData_3\r\n(SMURFIIES\\LENOVO)",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-02-26T08:16:48.313Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 49,
               "Title": "DeleteRoom.sql",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\DeleteRoom.sql",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\DeleteRoom.sql",
               "RelativeDocumentMoniker": "RoomData\\StoredProcedures\\DeleteRoom.sql",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\DeleteRoom.sql\r\n(localdb)\\ProjectModels.RoomData_3\r\n(SMURFIIES\\LENOVO)",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\DeleteRoom.sql\r\n(localdb)\\ProjectModels.RoomData_3\r\n(LAPTOP-NM03T6L6\\Administrator)",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
               "WhenOpened": "2026-02-26T08:16:51.916Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 50,
               "Title": "UpdateRoom.sql",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\UpdateRoom.sql",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\UpdateRoom.sql",
               "RelativeDocumentMoniker": "RoomData\\StoredProcedures\\UpdateRoom.sql",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\RoomData\\StoredProcedures\\UpdateRoom.sql\r\n(localdb)\\ProjectModels.RoomData_3\r\n(SMURFIIES\\LENOVO)",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\RoomData\\StoredProcedures\\UpdateRoom.sql\r\n(localdb)\\ProjectModels.RoomData_3\r\n(LAPTOP-NM03T6L6\\Administrator)",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
               "WhenOpened": "2026-02-26T11:20:47.693Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 52,
               "Title": "dbo.Room.sql",
               "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Room1/True/SqlTable/dbo.Room.sql",
               "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Room1/True/SqlTable/dbo.Room.sql",
@@ -698,167 +864,144 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 51,
               "Title": "dzb55pnm..sql",
               "DocumentMoniker": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\dzb55pnm..sql",
-              "RelativeDocumentMoniker": "..\\..\\..\\Administrator\\AppData\\Local\\Temp\\dzb55pnm..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\dzb55pnm..sql",
               "ToolTip": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\dzb55pnm..sql",
-              "RelativeToolTip": "..\\..\\..\\Administrator\\AppData\\Local\\Temp\\dzb55pnm..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\dzb55pnm..sql",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
               "WhenOpened": "2026-02-26T07:48:39.537Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 54,
               "Title": "HomeViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\ViewModels\\HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\ViewModels\\HomeViewModel.cs",
               "RelativeDocumentMoniker": "WPFMajani\\ViewModels\\HomeViewModel.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\ViewModels\\HomeViewModel.cs",
               "RelativeToolTip": "WPFMajani\\ViewModels\\HomeViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T05:58:33.302Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T05:58:33.302Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 53,
               "Title": "HomeView.xaml",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Views\\HomeView.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Views\\HomeView.xaml",
               "RelativeDocumentMoniker": "WPFMajani\\Views\\HomeView.xaml",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Views\\HomeView.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Views\\HomeView.xaml",
               "RelativeToolTip": "WPFMajani\\Views\\HomeView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-26T05:56:56.121Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T05:56:56.121Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 56,
               "Title": "MainViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\ViewModels\\MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\ViewModels\\MainViewModel.cs",
               "RelativeDocumentMoniker": "WPFMajani\\ViewModels\\MainViewModel.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\ViewModels\\MainViewModel.cs",
               "RelativeToolTip": "WPFMajani\\ViewModels\\MainViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T05:55:37.896Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T05:55:37.896Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 55,
               "Title": "BaseViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\ViewModels\\BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\ViewModels\\BaseViewModel.cs",
               "RelativeDocumentMoniker": "WPFMajani\\ViewModels\\BaseViewModel.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\ViewModels\\BaseViewModel.cs",
               "RelativeToolTip": "WPFMajani\\ViewModels\\BaseViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T05:59:09.207Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T05:59:09.207Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 57,
               "Title": "OpenNavigateToRoomManagementCommand.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\OpenNavigateToRoomManagementCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\OpenNavigateToRoomManagementCommand.cs",
               "RelativeDocumentMoniker": "WPFMajani\\Commands\\OpenNavigateToRoomManagementCommand.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Commands\\OpenNavigateToRoomManagementCommand.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Commands\\OpenNavigateToRoomManagementCommand.cs",
               "RelativeToolTip": "WPFMajani\\Commands\\OpenNavigateToRoomManagementCommand.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T06:07:54.85Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T06:07:54.85Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 58,
               "Title": "ResourcePart.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\.vsdbgsrc\\6b2dfb9d5e4949b718ee78fa9415cabf37518e9447a2764ba224d240518b710f\\ResourcePart.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Administrator\\AppData\\Local\\Temp\\.vsdbgsrc\\6b2dfb9d5e4949b718ee78fa9415cabf37518e9447a2764ba224d240518b710f\\ResourcePart.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\6b2dfb9d5e4949b718ee78fa9415cabf37518e9447a2764ba224d240518b710f\\ResourcePart.cs",
               "ToolTip": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\.vsdbgsrc\\6b2dfb9d5e4949b718ee78fa9415cabf37518e9447a2764ba224d240518b710f\\ResourcePart.cs",
-              "RelativeToolTip": "..\\..\\..\\Administrator\\AppData\\Local\\Temp\\.vsdbgsrc\\6b2dfb9d5e4949b718ee78fa9415cabf37518e9447a2764ba224d240518b710f\\ResourcePart.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\6b2dfb9d5e4949b718ee78fa9415cabf37518e9447a2764ba224d240518b710f\\ResourcePart.cs",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-26T07:01:27.858Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 60,
               "Title": "NavigationStore.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Stores\\NavigationStore.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Stores\\NavigationStore.cs",
               "RelativeDocumentMoniker": "WPFMajani\\Stores\\NavigationStore.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Stores\\NavigationStore.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Stores\\NavigationStore.cs",
               "RelativeToolTip": "WPFMajani\\Stores\\NavigationStore.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T06:00:03.775Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T06:00:03.775Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 62,
               "Title": "INavigationService.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Services\\INavigationService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Services\\INavigationService.cs",
               "RelativeDocumentMoniker": "WPFMajani\\Services\\INavigationService.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Services\\INavigationService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Services\\INavigationService.cs",
               "RelativeToolTip": "WPFMajani\\Services\\INavigationService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T06:00:23.653Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T06:00:23.653Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 59,
               "Title": "RoomModel.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainMajani\\Models\\RoomModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainMajani\\Models\\RoomModel.cs",
               "RelativeDocumentMoniker": "DomainMajani\\Models\\RoomModel.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\DomainMajani\\Models\\RoomModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\DomainMajani\\Models\\RoomModel.cs",
               "RelativeToolTip": "DomainMajani\\Models\\RoomModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T06:42:19.69Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T06:42:19.69Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 61,
               "Title": "NavigationStore.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Services\\NavigationStore.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Services\\NavigationStore.cs",
               "RelativeDocumentMoniker": "WPFMajani\\Services\\NavigationStore.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Services\\NavigationStore.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Services\\NavigationStore.cs",
               "RelativeToolTip": "WPFMajani\\Services\\NavigationStore.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T06:00:55.276Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T06:00:55.276Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 63,
               "Title": "MainView.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Views\\MainView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Views\\MainView.xaml.cs",
               "RelativeDocumentMoniker": "WPFMajani\\Views\\MainView.xaml.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\Views\\MainView.xaml.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\New folder (3)\\New folder\\ZOEIPT102\\WPFMajani\\Views\\MainView.xaml.cs",
               "RelativeToolTip": "WPFMajani\\Views\\MainView.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T05:55:57.237Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 51,
-              "Title": "WPFMajani.csproj",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\WPFMajani.csproj",
-              "RelativeDocumentMoniker": "WPFMajani\\WPFMajani.csproj",
-              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\IPT102-2\\WPFMajani\\WPFMajani.csproj",
-              "RelativeToolTip": "WPFMajani\\WPFMajani.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-02-26T05:50:02.226Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T05:55:57.237Z"
             }
           ]
         }

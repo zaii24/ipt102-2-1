@@ -22,3 +22,15 @@ C:\Users\LENOVO\Desktop\IPT102-2\DomainMajani\obj\Debug\net9.0\DomainMajani.dll
 C:\Users\LENOVO\Desktop\IPT102-2\DomainMajani\obj\Debug\net9.0\refint\DomainMajani.dll
 C:\Users\LENOVO\Desktop\IPT102-2\DomainMajani\obj\Debug\net9.0\DomainMajani.pdb
 C:\Users\LENOVO\Desktop\IPT102-2\DomainMajani\obj\Debug\net9.0\ref\DomainMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainMajani\bin\Debug\net9.0\DomainMajani.deps.json
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainMajani\bin\Debug\net9.0\DomainMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainMajani\bin\Debug\net9.0\DomainMajani.pdb
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainMajani\obj\Debug\net9.0\DomainMajani.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainMajani\obj\Debug\net9.0\DomainMajani.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainMajani\obj\Debug\net9.0\DomainMajani.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainMajani\obj\Debug\net9.0\DomainMajani.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainMajani\obj\Debug\net9.0\DomainMajani.sourcelink.json
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainMajani\obj\Debug\net9.0\DomainMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainMajani\obj\Debug\net9.0\refint\DomainMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainMajani\obj\Debug\net9.0\DomainMajani.pdb
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainMajani\obj\Debug\net9.0\ref\DomainMajani.dll

@@ -34,3 +34,21 @@ C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajan
 C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\refint\FrameworkMajani.dll
 C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\FrameworkMajani.pdb
 C:\Users\LENOVO\Desktop\IPT102-2\DomainFramework\obj\Debug\net9.0\ref\FrameworkMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\bin\Debug\net9.0\FrameworkMajani.deps.json
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\bin\Debug\net9.0\FrameworkMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\bin\Debug\net9.0\FrameworkMajani.pdb
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\bin\Debug\net9.0\DomainMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\bin\Debug\net9.0\MajaniRepository.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\bin\Debug\net9.0\DomainMajani.pdb
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\bin\Debug\net9.0\MajaniRepository.pdb
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\obj\Debug\net9.0\FrameworkMajani.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\obj\Debug\net9.0\FrameworkMajani.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\obj\Debug\net9.0\FrameworkMajani.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\obj\Debug\net9.0\FrameworkMajani.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\obj\Debug\net9.0\FrameworkMajani.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\obj\Debug\net9.0\FrameworkMajani.sourcelink.json
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\obj\Debug\net9.0\Framewor.19BA697B.Up2Date
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\obj\Debug\net9.0\FrameworkMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\obj\Debug\net9.0\refint\FrameworkMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\obj\Debug\net9.0\FrameworkMajani.pdb
+C:\Users\Administrator\Desktop\New folder (3)\New folder\ZOEIPT102\DomainFramework\obj\Debug\net9.0\ref\FrameworkMajani.dll
