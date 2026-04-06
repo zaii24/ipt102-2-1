@@ -8,6 +8,9 @@
 @inject ICreateRoom CreateRoom
 @inject IUpdateRoom UpdateRoom
 @inject IDeleteRoom DeleteRoom
+@using Microsoft.AspNetCore.Authorization
+
+@attribute [Authorize]
 
 <PageTitle>Room Management</PageTitle>
 

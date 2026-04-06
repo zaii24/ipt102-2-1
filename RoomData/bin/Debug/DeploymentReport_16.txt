@@ -1,0 +1,20 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[RoomData] (Table)
+       [dbo].[CreateRoom] (Procedure)
+       [dbo].[DeleteRoom] (Procedure)
+       [dbo].[GetAllRooms] (Procedure)
+       [dbo].[GetRoomByNumber] (Procedure)
+       [dbo].[UpdateRoom] (Procedure)
+
+** Supporting actions

@@ -36,6 +36,9 @@ builder.Services.AddIdentityCore<ApplicationUser>(options => options.SignIn.Requ
 	.AddSignInManager()
 	.AddDefaultTokenProviders();
 
+// Register the email sender service
+builder.Services.AddScoped<IEmailSender<ApplicationUser>, IdentityNoOpEmailSender>();
+
 // Add authorization
 builder.Services.AddAuthorization();
 
@@ -52,6 +55,7 @@ builder.Services.AddScoped<IUpdateRoom, UpdateRoom>();
 builder.Services.AddScoped<IDeleteRoom, DeleteRoom>();
 builder.Services.AddScoped<IGetAllRooms, GetAllRooms>();
 builder.Services.AddScoped<IGetRoomByNumber, GetRoomByNumber>();
+
 
 var app = builder.Build();
 
@@ -78,5 +82,12 @@ app.MapRazorComponents<App>()
 
 // Map authentication endpoints
 app.MapAdditionalIdentityEndpoints();
+
+
+using (var scope = app.Services.CreateScope())
+{
+	var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
+	db.Database.Migrate();
+} 
 
 app.Run();
